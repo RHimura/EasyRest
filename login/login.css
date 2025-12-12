@@ -1,0 +1,169 @@
+:root {
+    --cor-primaria: rgb(68,122,156);
+    --cor-escura: #1D3557;
+    --cor-clara: #F1FAEE;
+    --cor-destaque: #A8DADC;
+    --cor-texto: #457B9D;
+    --fonte-familia: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.pagina-login {
+    font-family: var(--fonte-familia);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.container-fundo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NDAzODV8MHwxfGFsbHx8fHx8fHx8fDE3MjU4Nzk5MjB8&lib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+    filter: blur(8px) brightness(0.8);
+    z-index: -1;
+}
+
+.container-login {
+    padding: 20px;
+}
+
+.caixa-login {
+    width: 100%;
+    max-width: 400px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.caixa-login .logo {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--cor-escura);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.caixa-login h2 {
+    color: var(--cor-escura);
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.caixa-login form {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-input {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.grupo-input i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.grupo-input input {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: var(--fonte-familia);
+    transition: border-color 0.3s ease;
+}
+
+.grupo-input input:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+}
+
+.grupo-input select {
+    width: 100%;
+    padding: 12px 12px 12px 45px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: var(--fonte-familia);
+    transition: border-color 0.3s ease;
+    background-color: #fff;
+    color: var(--cor-texto);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.grupo-input select:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+}
+
+.opcoes-formulario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.lembrar-me {
+    display: flex;
+    align-items: center;
+}
+
+.lembrar-me label {
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+a.esqueceu-senha,
+.link-cadastro a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a.esqueceu-senha:hover,
+.link-cadastro a:hover {
+    text-decoration: underline;
+}
+
+.btn-primario {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.btn-primario:hover {
+    background-color: #e28f96;
+}
+
+.link-cadastro {
+    font-size: 0.95rem;
+}
